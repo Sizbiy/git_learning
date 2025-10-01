@@ -1,0 +1,5 @@
+Тренажер по GIT
+https://learngitbranching.js.org/?locale=ru_RU
+
+Учебный модуль от Microsoft "Введение в GIT"
+https://learn.microsoft.com/ru-ru/training/modules/intro-to-git/
